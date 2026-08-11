@@ -1,0 +1,60 @@
+# Compiled object files
+*.o
+*.obj
+
+# Compiled executable files
+*.exe
+*.out
+*.app
+*.a
+*.so
+*.dylib
+*.dll
+
+# Debug files
+*.dSYM/
+*.su
+*.gch
+*.pch
+
+# Precompiled headers
+*.gch
+*.pch
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Build directories
+build/
+dist/
+bin/
+lib/
+
+# Dependency files
+*.d
+*.dep
+
+# gcov files
+*.gcda
+*.gcno
+
+# ctags
+tags
+.tags
+
+# Python
+__pycache__/
+*.pyc
